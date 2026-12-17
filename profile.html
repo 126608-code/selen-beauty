@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Профил - Selen Beauty</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+<div class="salon-menu border-bottom">
+ <div class="container">
+      <nav class="navbar navbar-expand-lg"> <a class="navbar-brand salon-color fs-4" href="index.html"><i class="bi bi-flower1" aria-hidden="true"></i> Selen Beauty</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Отвори менюто">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Начало</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">За нас</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Услуги</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacts.html">Контакти</a></li>
+        <li class="nav-item"><a class="nav-link active fw-bold" aria-current="page" href="profile.html">Профил</a></li>
+          </ul>
+          <div class="d-grid d-lg-block"><a href="login.html" class="btn btn-salon"><i class="bi bi-person-circle" aria-hidden="true"></i> Вход</a>
+      </div>
+       </div>
+      </nav>
+    </div>
+  </div>
+  <main class="flex-grow-1">
+    <div class="container mt-4">
+      <h1 class="salon-color mb-4">Моят профил</h1>
+      <div class="row g-3">
+        <div class="col-lg-3">
+          <div class="card mb-3"><div class="card-body text-center">
+            <img src="img/avatar.svg" id="avatar" class="rounded-circle avatar" alt="Аватар на потребителя" width="120" height="120">
+            <h2 class="h5 mt-3" id="profileName">Потребител</h2>
+            <p class="text-muted small" id="profileEmail">kursova@gmail.com</p>
+            <div class="d-grid"><a href="login.html" class="btn btn-outline-salon" id="logout"><i class="bi bi-box-arrow-in-right" aria-hidden="true"></i> Изход</a></div>
+          </div></div>
+          <div class="card d-none d-lg-block"><div class="card-body"><h2 class="h5">Нужда от помощ?</h2><a href="contacts.html">Свържи се с нас</a></div></div>
+        </div>
+        <div class="col-lg-9">
+          <div class="card"><div class="card-body">
+            <h2 class="h4">Редактиране на профил</h2>
+            <form id="profileForm">
+              <div class="mb-3">
+            <label for="photo" class="form-label">Снимка / аватар</label>
+              <input type="file" id="photo" class="form-control" accept="image/png,image/jpeg,image/webp">
+              <div class="form-text">PNG, JPG или WebP до 2 MB. Снимката се показва вляво.</div>
+              </div>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="fullName" class="form-label">Име и фамилия</label>
+                  <input id="fullName" type="text" class="form-control" value="Селен Амиш" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="username" class="form-label">Потребителско име</label>
+                  <input id="username" type="text" class="form-control" value="Selen123" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Имейл</label>
+                  <input id="email" type="email" class="form-control" value="selen@gmail.com" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="address" class="form-label">Адрес</label>
+                  <input id="address" type="text" class="form-control" placeholder="Град, улица">
+                </div>
+                <div class="col-12"><label for="bio" class="form-label">За мен</label><textarea id="bio" class="form-control" rows="3" placeholder="Кратко описание"></textarea></div>
+                <div class="col-md-6"><label for="facebook" class="form-label">Facebook</label><div class="input-group"><span class="input-group-text"><i class="bi bi-facebook" aria-hidden="true"></i></span><input id="facebook" type="url" class="form-control" placeholder="https://..."></div></div>
+                <div class="col-md-6"><label for="instagram" class="form-label">Instagram</label><div class="input-group"><span class="input-group-text"><i class="bi bi-instagram" aria-hidden="true"></i></span><input id="instagram" type="url" class="form-control" placeholder="https://..."></div></div>
+              </div>
+              <hr>
+              <h3 class="h5">Промяна на парола</h3>
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <label for="oldPassword" class="form-label">Текуща парола</label>
+                  <input id="oldPassword" type="password" class="form-control" autocomplete="off">
+                </div>
+                <div class="col-md-4">
+                  <label for="newPassword" class="form-label">Нова парола</label>
+                  <input id="newPassword" type="password" class="form-control" minlength="8" autocomplete="off">
+                </div>
+                <div class="col-md-4">
+                  <label for="repeatPassword" class="form-label">Повтори паролата</label>
+                  <input id="repeatPassword" type="password" class="form-control" autocomplete="off">
+                </div>
+              </div>
+              <div class="form-check mt-3">
+                <input type="checkbox" class="form-check-input" id="offers">
+                <label for="offers" class="form-check-label">Искам информация за нови услуги</label>
+              </div>
+              <div class="d-grid d-lg-block text-lg-end mt-4"><button type="submit" class="btn btn-salon"><i class="bi bi-check-circle" aria-hidden="true"></i> Запази промените</button></div>
+              <p id="profileMessage" class="mt-3 mb-0" role="status"></p>
+            </form>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="footer mt-5 py-4">
+    <div class="container">
+      <div class="row align-items-center text-center text-lg-start g-2">
+        <div class="col-lg-5">Selen Beauty &copy; 2026 <small class="d-block">Салон за красота</small></div>
+        <div class="col-lg-4"><a href="contacts.html">Контакти и работно време</a></div>
+        <div class="col-lg-3 text-lg-end"><a class="fs-4 me-3" href="https://www.facebook.com/" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+      <a class="fs-4" href="https://www.instagram.com/" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+      </div>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script>
+    let photo = document.getElementById('photo');
+    let message = document.getElementById('profileMessage');
+    photo.onchange = function () {
+        let file = photo.files[0];
+        if (!file) return;
+        if ((file.type !== 'image/png' && file.type !== 'image/jpeg' && file.type !== 'image/webp') || file.size > 2097152) {
+            message.className = 'text-danger mt-3';
+            message.textContent = 'Избери PNG, JPG или WebP до 2 MB.';
+            photo.value = '';
+            return;}
+        let reader = new FileReader();
+        reader.onload = function () {
+            document.getElementById('avatar').src = reader.result;
+            message.textContent = '';};
+        reader.readAsDataURL(file);};
+    let profileForm = document.getElementById('profileForm');
+    profileForm.onsubmit = function (event) {
+        event.preventDefault();
+        let old = document.getElementById('oldPassword');
+        let password = document.getElementById('newPassword');
+        let repeat = document.getElementById('repeatPassword');
+        if (old.value !== '' || password.value !== '' || repeat.value !== '') {
+          if (old.value !== 'selen123' || password.value.length < 8 || password.value !== repeat.value) {
+                message.className = 'text-danger mt-3';
+                message.textContent = 'Провери текущата парола и новите пароли.';
+                return;
+       }
+      }
+        document.getElementById('profileName').textContent = document.getElementById('fullName').value;
+        document.getElementById('profileEmail').textContent = document.getElementById('email').value;
+        old.value = '';
+        password.value = '';
+        repeat.value = '';
+        message.className = 'text-success mt-3';
+        message.textContent = 'Данните са обновени на екрана.';
+    };
+  </script>
+</body>
+</html>

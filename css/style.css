@@ -1,0 +1,56 @@
+body {
+    background: #fffafb;
+    font-family: Roboto, Arial, sans-serif;
+    color: #382832;
+}
+.salon-color, a, .navbar .nav-link.active {
+    color: #a32f68;
+}
+a:hover {
+    color: #81234f;
+}
+.salon-menu {
+    background: #f2bfd2;
+}
+.hero {
+background: linear-gradient(90deg, #f6d5e1, #fffafb);
+}
+.footer {
+    background: #f2d2df;
+}
+.btn-salon {
+    background-color: #a32f68;
+    border-color: #a32f68;
+    color: white;
+}
+.btn-outline-salon {
+    border-color: #a32f68;
+    color: #a32f68;}
+.btn.btn-salon:hover, .btn.btn-salon:focus, .btn.btn-salon:active,
+.btn.btn-outline-salon:hover, .btn.btn-outline-salon:focus, .btn.btn-outline-salon:active {
+    background-color: #81234f;
+    border-color: #81234f;
+    color: white;
+}
+.btn-salon:focus-visible, .btn-outline-salon:focus-visible {
+    outline: 2px solid #81234f;
+    outline-offset: 2px;
+}
+.card, .list-group-item {
+    border-color: #e8bfd2;
+}
+.list-group-item-action:hover {
+    background-color: #fce4ec;
+}
+.accordion-button:not(.collapsed) {
+    background: #f2d2df;
+    color: #81234f;
+}
+.avatar, .salon-photo {
+    object-fit: cover;
+}
+.salon-photo {
+    aspect-ratio: 8 / 5;
+    height: auto;
+}
+
